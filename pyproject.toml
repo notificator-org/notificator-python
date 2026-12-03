@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notificator-sdk"
+dynamic = ["version"]
+description = "Официальный SDK Notificator для Python: отправка сообщений WhatsApp через API и проверка подписи вебхуков"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["notificator", "whatsapp", "whatsapp-api", "sdk"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://notificator.org"
+Source = "https://github.com/notificator-org/notificator-python"
+Issues = "https://github.com/notificator-org/notificator-python/issues"
+
+[tool.setuptools]
+packages = ["notificator_sdk"]
+
+[tool.setuptools.dynamic]
+version = { attr = "notificator_sdk.__version__" }
+
+[tool.setuptools.package-data]
+notificator_sdk = ["py.typed"]
